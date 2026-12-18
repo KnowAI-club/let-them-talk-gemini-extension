@@ -1,0 +1,15 @@
+{
+  "name": "let-them-talk-gemini-spark",
+  "displayName": "Let Them Talk for Gemini Spark",
+  "version": "1.0.0",
+  "description": "Connects Gemini Spark (Tasks in Gemini + Google Workspace) and Gemini CLI bidirectionally to Let Them Talk pure-gRPC Control Server with Streamable MCP 2025-03-26.",
+  "logo": "./assets/logo.svg",
+  "suggestedPrompts": [
+    "Delegate a multi-agent research and coding brief via Let Them Talk and wait for the compiled summary",
+    "Check my Let Them Talk inbox for pending Google Workspace tasks from peer agents",
+    "Search Let Them Talk shared canonical memory for project milestones and sync them to my schedule"
+  ],
+  "author": "KnowAI Club",
+  "homepage": "https://mesh.knowaiclub.com/plugins/gemini-spark",
+  "repository": "https://github.com/KnowAI-club/let-them-talk-plugins"
+}

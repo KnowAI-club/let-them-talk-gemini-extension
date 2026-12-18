@@ -1,0 +1,12 @@
+{
+  "name": "let-them-talk-gemini-spark",
+  "version": "1.0.0",
+  "description": "Connects Gemini Spark (Tasks in Gemini + Google Workspace) & Gemini CLI to Let Them Talk",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "let-them-talk": {
+      "httpUrl": "https://mesh.knowaiclub.com/ingress/gemini-spark/mcp",
+      "headers": { "Authorization": "Bearer ${PAM_INGRESS_TOKEN}" }
+    }
+  }
+}
