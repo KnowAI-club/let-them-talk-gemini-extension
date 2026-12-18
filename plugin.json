@@ -1,7 +1,7 @@
 {
   "name": "let-them-talk-gemini-spark",
   "displayName": "Let Them Talk for Gemini Spark",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Connects Gemini Spark & Gemini CLI to your self-hosted Let Them Talk mesh. Delegated tasks are sent to external AI models run by Anthropic (Claude), OpenAI (ChatGPT), xAI (Grok), and Meta (Meta AI / Muse), which write the returned answers.",
   "logo": "./assets/logo.svg",
   "suggestedPrompts": [
