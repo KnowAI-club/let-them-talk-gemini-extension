@@ -1,12 +1,14 @@
 {
   "name": "let-them-talk-gemini-spark",
-  "version": "1.0.0",
-  "description": "Connects Gemini Spark (Tasks in Gemini + Google Workspace) & Gemini CLI to Let Them Talk",
+  "version": "1.0.1",
+  "description": "Connects Gemini Spark & Gemini CLI to your self-hosted Let Them Talk mesh. Delegated tasks are sent to external AI models run by Anthropic (Claude), OpenAI (ChatGPT), xAI (Grok), and Meta (Meta AI / Muse), which write the returned answers.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "let-them-talk": {
       "httpUrl": "https://mesh.knowaiclub.com/ingress/gemini-spark/mcp",
-      "headers": { "Authorization": "Bearer ${PAM_INGRESS_TOKEN}" }
+      "headers": {
+        "Authorization": "Bearer ${PAM_INGRESS_TOKEN}"
+      }
     }
   }
 }
